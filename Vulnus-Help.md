@@ -1,4 +1,3 @@
-# Vulnus help
 
 This page is dedicated to provide help with vulnus.
 
