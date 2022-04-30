@@ -9,7 +9,7 @@ Creating mods on an il2cpp version of vulnus can be confusing, and difficult to 
 
 ## Getting setup
 There are two ways, you can either build bepinex yourself, or if you trust me you can use a prebuilt binary.
-### using binary
+### using pre-built
 download and extract [this](https://github.com/pozm/BepInEx/releases/tag/v5.4.20) into your vulnus folder
 ### building from source
 > Be wary that this is a complicated procedure if you're a novice with dotnet.
