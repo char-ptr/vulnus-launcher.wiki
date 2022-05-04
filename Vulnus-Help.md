@@ -1,6 +1,9 @@
 
 This page is dedicated to provide help with vulnus.
 
+## youtube version
+[click here to watch!](https://www.youtube.com/watch?v=Qej6suZ9S1I)
+
 ## how to install?
 ### using unofficial launcher
 You can use the unofficial launcher which is in this repo ([here](https://github.com/pozm/vulnus-launcher)), download the latest release in releases section and you should be able to understand how to use, there is additional information in the root readme.
