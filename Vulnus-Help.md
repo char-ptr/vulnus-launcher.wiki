@@ -13,14 +13,17 @@ You can download the game by going to the [vulnus repo](https://github.com/beat-
 ## How do i add custom maps?
 firstly to get maps, you currently must download them from the discord. 
 ### using unofficial launcher
-Go to `documents>vulnus-launcher>game_maps` and add any maps which you download from the discord and they should work cross all versions which you have installed.
+Go to settings in vulnus launcher and open launcher folder, then navigate to game_maps and add any maps which you download from the discord and they should work cross all versions which you have installed.
 ### default
 download the map and navigate to where ever your vulnus install is and put it inside of maps folder.
 
 ## How do i use a custom cursor?
 To use a cursor you must put it inside the folder called "assets" in the game folder, and the file **must** be called assets.png.
 ### using unofficial launcher
-your game folder will be `documents>vulnus-launcher>(version)`. there is plans to add multi version support for this aswell.
+how to find your game folder on vulnus-launcher:
+
+Go to settings in vulnus launcher and open launcher folder, then navigate to the version you installed
+> there is plans to add multi version support for this aswell.
 ### where do i get cursors?
 cursors can be any image which you have and is a square aspect ratio, you can find premade ones in the vulnus discord under cursors channel.
 
