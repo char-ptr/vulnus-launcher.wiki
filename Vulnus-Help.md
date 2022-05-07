@@ -18,7 +18,7 @@ Go to settings in vulnus launcher and open launcher folder, then navigate to gam
 download the map and navigate to where ever your vulnus install is and put it inside of maps folder.
 
 ## How do i use a custom cursor?
-To use a cursor you must put it inside the folder called "assets" in the game folder, and the file **must** be called assets.png.
+To use a cursor you must put it inside the folder called "assets" in the game folder, and the file **must** be called cursor.png.
 ### using unofficial launcher
 how to find your game folder on vulnus-launcher:
 
