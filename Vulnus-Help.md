@@ -29,5 +29,5 @@ cursors can be any image which you have and is a square aspect ratio, you can fi
 
 ### Why does the map not play and values are high?
 This is a bug when trying to load the audio file, it can be caused by two things.
-A) The path to the mp3 file has invalid uri symbols in it, this can be fixed relatively easily, and i have made a [tool](https://github.com/pozm/vulnus-map-fixer) to fix this bug
-B) The audio data is corrupted, this is harder to fix, but one way which you can fix it is by running it through ffmpeg and re-encoding it.
+- A) The path to the mp3 file has invalid uri symbols in it, this can be fixed relatively easily, and i have made a [tool](https://github.com/pozm/vulnus-map-fixer) to fix this bug
+- B) The audio data is corrupted, this is harder to fix, but one way which you can fix it is by running it through ffmpeg and re-encoding it.
